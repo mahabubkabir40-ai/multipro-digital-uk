@@ -11,8 +11,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=optional" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=3">
 
   <script type="application/ld+json">
   {
@@ -29,91 +29,51 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand" aria-label="MultiPro Digital Home">
-        <img src="/favicon.svg" alt="" width="38" height="38" class="brand-icon" aria-hidden="true">
+        <img src="/favicon.svg" alt="" width="34" height="34" class="brand-icon" aria-hidden="true">
         <span>MultiPro <span class="brand-accent">Digital</span></span>
       </a>
       <nav class="nav-links" data-nav-links>
-        <a href="/estimator/">Quote Calculator</a>
-        <a href="/#offer">7-Day Build</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true">Trades ▾</button>
+          <div class="nav-dropdown-menu">
+            <a href="/resin-driveways/">Resin-Bound Driveways</a>
+            <a href="/resin-flooring/" class="active">Resin &amp; Epoxy Flooring</a>
+            <a href="/polished-concrete/">Polished Concrete &amp; Microcement</a>
+          </div>
+        </div>
+        <a href="/estimator/">Quote calculator</a>
+        <a href="/#offer">7-day build</a>
         <a href="/contact/">Contact</a>
       </nav>
-      <a href="#audit" class="header-cta">Get Free 60s Video Audit</a>
+      <a href="#audit" class="header-cta">Free 60s video audit</a>
       <button class="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false" data-menu-toggle>☰</button>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
+    <section class="trade-hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="/images/resin-flooring-uk.jpg" alt="" width="1600" height="900">
+      </div>
+      <div class="container">
+        <div class="trade-hero-inner">
           <nav class="breadcrumbs" aria-label="Breadcrumb">
-            <a href="/">Home</a> <span>/</span> <span>Resin &amp; Epoxy Flooring</span>
+            <a href="/">Home</a> <span>/</span> <span>Resin and epoxy flooring</span>
           </nav>
-          <div class="status-badge">
-            <span class="pulse-dot"></span>
-            UK Resin &amp; Epoxy Flooring Contractors • £750 Fixed 7-Day Build
-          </div>
-          <h1>Capture High-Margin Commercial &amp; Garage <span class="accent">Resin Flooring Contracts Direct.</span></h1>
-          <p class="hero-lead">
-            Built for UK commercial resin applicators and garage epoxy crews who want warehouse managers and serious homeowners — not people expecting £200 DIY floor paint. Get a fast-loading phone &amp; desktop website, live m² estimator and your Google Maps sorted in <strong>7 days for £750</strong>.
+          <h1 class="trade-hero-title">Win commercial and garage <span class="accent">resin flooring direct.</span></h1>
+          <p class="trade-hero-copy">
+            Fast websites, live m² flooring estimators, and Google Maps setups built for UK resin applicators in 7 days for £750 fixed.
           </p>
-
-          <ul class="hero-bullets">
-            <li><span class="check-icon">✓</span><span><strong>Proper Flooring Specs:</strong> Enclosed diamond grinding, shot-blasting, liquid DPM moisture barriers, garage flake systems, heavy-duty PU screeds, MMA fast-cure, and FeRFA standards.</span></li>
-            <li><span class="check-icon">✓</span><span><strong>Shows Real m² Costs Up Front:</strong> Sets realistic UK per-m² expectations for domestic garages and industrial units before you travel out to measure up.</span></li>
-            <li><span class="check-icon">✓</span><span><strong>Year-Round Indoor Demand:</strong> Sit at the top of Google Maps for Q1 factory/warehouse refurbishments and domestic garage makeovers.</span></li>
-          </ul>
+          <a href="#audit" class="btn-primary">Get your free 60s flooring audit →</a>
         </div>
-
-        <aside class="audit-card" id="audit">
-          <div class="audit-card-header">
-            <h2>Free 60-Second Flooring Audit</h2>
-            <p>We’ll show you why competing UK resin contractors outrank you on Google and the 2 fast fixes to close that gap.</p>
-          </div>
-          <form class="form-grid" data-audit-form>
-            <input type="hidden" name="_subject" value="UK Resin Flooring 60s Audit Request">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="Trade" value="Resin & Epoxy Flooring">
-            <input type="hidden" name="_ts" value="">
-            <input type="text" name="_honey" class="hp-field" aria-hidden="true" aria-label="Leave blank" tabindex="-1" autocomplete="off">
-
-            <div class="form-row-2">
-              <div class="form-field">
-                <label for="name">Your Name *</label>
-                <input id="name" name="Name" type="text" required>
-              </div>
-              <div class="form-field">
-                <label for="company">Company Name (Ltd) *</label>
-                <input id="company" name="Company" type="text" required>
-              </div>
-            </div>
-
-            <div class="form-field">
-              <label for="town">Primary Town / Region *</label>
-              <input id="town" name="Town_County" type="text" required>
-            </div>
-            <div class="form-field">
-              <label for="email">Work Email *</label>
-              <input id="email" name="Email" type="email" required>
-            </div>
-            <div class="form-field">
-              <label for="website">Website or Google Maps URL</label>
-              <input id="website" name="Website" type="text">
-            </div>
-
-            <button type="submit" class="btn-primary">Send My Free 60s Flooring Audit →</button>
-            <div class="form-feedback" data-form-feedback></div>
-          </form>
-        </aside>
       </div>
     </section>
 
     <section class="section" id="estimator">
       <div class="container">
-        <div class="section-header center">
-          <span class="section-kicker">Interactive Demo</span>
-          <h2>Live UK Resin &amp; Epoxy Flooring Cost Estimator</h2>
-          <p>Calibrated to your exact domestic flake or commercial PU/epoxy rates and embedded directly onto your website.</p>
+        <div class="section-head">
+          <h2>Test the live UK resin and epoxy flooring calculator.</h2>
+          <p>Calibrated to your exact domestic flake or commercial PU and epoxy rates, embedded directly onto your website.</p>
         </div>
 
         <div class="estimator-shell" data-estimator data-default-trade="flooring">
@@ -124,29 +84,88 @@
             <div class="est-controls">
               <div>
                 <div class="est-label-row">
-                  <label for="area-slider">Floor Area (m²)</label>
+                  <label for="area-slider">Floor area (m²)</label>
                   <span class="est-area-readout" data-area-readout>45 m²</span>
                 </div>
                 <input id="area-slider" class="range-slider" type="range" min="20" max="250" step="5" value="45" data-area-slider>
                 <div class="range-scale">
-                  <span>20 m² (Single Garage)</span>
+                  <span>20 m² (Single garage)</span>
                   <span>100 m² (Workshop)</span>
                   <span data-max-scale>250 m²</span>
                 </div>
               </div>
               <div>
-                <div class="est-label-row"><label>Coating System Specification</label></div>
+                <div class="est-label-row"><span class="est-field-label">Coating system specification</span></div>
                 <div class="spec-options" data-spec-options></div>
               </div>
             </div>
             <div class="est-output">
-              <div class="est-output-tag">Estimated UK Resin Floor Guide</div>
-              <div class="est-price-range" data-price-range>£2,950 – £4,050</div>
-              <div class="est-rate-detail" data-rate-detail></div>
-              <div class="est-why-box" data-why-box></div>
-              <a href="#audit" class="btn-primary">Install This on My Site (£750 Build) →</a>
+              <div>
+                <div class="est-output-tag">Estimated UK resin floor guide</div>
+                <div class="est-price-range" data-price-range>£2,950 to £4,050</div>
+                <div class="est-rate-detail" data-rate-detail></div>
+                <div class="est-why-box" data-why-box></div>
+              </div>
+              <a href="#audit" class="btn-primary btn-full">Install this on my site (£750 build) →</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-deep" id="audit">
+      <div class="container">
+        <div class="audit-split">
+          <div class="audit-intro">
+            <h2>Filter out £200 DIY paint shoppers automatically.</h2>
+            <p>We show you why competing UK resin flooring contractors outrank you on Google and the 2 fast fixes to close that gap.</p>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span><strong>Proper flooring specs:</strong> Enclosed diamond grinding, shot-blasting, liquid DPM moisture barriers, garage flake systems, heavy-duty PU screeds, MMA fast-cure, and FeRFA standards.</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Shows real m² costs upfront:</strong> Sets realistic UK per-m² expectations for domestic garages and industrial units before you travel out to measure up.</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Year-round indoor demand:</strong> Sit at the top of Google Maps for factory, warehouse, and domestic garage refurbishments.</span></li>
+            </ul>
+          </div>
+
+          <aside class="audit-card">
+            <div class="audit-card-header">
+              <h3>Free 60-second flooring audit</h3>
+              <p>Delivered straight to your inbox within 1 UK working day.</p>
+            </div>
+            <form class="form-grid" data-audit-form>
+              <input type="hidden" name="_subject" value="UK Resin Flooring 60s Audit Request">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="Trade" value="Resin & Epoxy Flooring">
+              <input type="hidden" name="_ts" value="">
+              <input type="text" name="_honey" class="hp-field" aria-hidden="true" aria-label="Leave blank" tabindex="-1" autocomplete="off">
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="name">Your name *</label>
+                  <input id="name" name="Name" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="company">Company name (Ltd) *</label>
+                  <input id="company" name="Company" type="text" required>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="town">Primary town or region *</label>
+                <input id="town" name="Town_County" type="text" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Work email *</label>
+                <input id="email" name="Email" type="email" required>
+              </div>
+              <div class="form-field">
+                <label for="website">Website or Google Maps URL</label>
+                <input id="website" name="Website" type="text">
+              </div>
+
+              <button type="submit" class="btn-primary btn-full">Send my free 60s flooring audit →</button>
+              <div class="form-feedback" data-form-feedback></div>
+            </form>
+          </aside>
         </div>
       </div>
     </section>
@@ -155,11 +174,11 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom">
-        <span>© 2026 MultiPro Digital UK • <a href="mailto:mahabub@multiprodigital.co.uk" style="color:var(--brand-lime);">mahabub@multiprodigital.co.uk</a></span>
-        <span><a href="/">Home</a> · <a href="/resin-driveways/">Resin Driveways</a> · <a href="/polished-concrete/">Polished Concrete</a> · <a href="https://www.linkedin.com/in/mahabub-kabir/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.instagram.com/multiprodigitalagency/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="/privacy-policy/">Privacy Notice</a></span>
+        <span>© 2026 MultiPro Digital UK · <a href="mailto:mahabub@multiprodigital.co.uk" style="color:var(--brand-lime);">mahabub@multiprodigital.co.uk</a></span>
+        <span><a href="/">Home</a> · <a href="/resin-driveways/">Resin Driveways</a> · <a href="/polished-concrete/">Polished Concrete</a> · <a href="/contact/">Contact</a> · <a href="https://www.linkedin.com/in/mahabub-kabir/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.instagram.com/multiprodigitalagency/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="/privacy-policy/">Privacy Notice</a></span>
       </div>
     </div>
   </footer>
-  <script src="/app.js" defer></script>
+  <script src="/app.js?v=3" defer></script>
 </body>
 </html>
